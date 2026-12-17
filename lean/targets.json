@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-122324-1DF5-ErdosMinimumModulusQuestionForDistinctCoveringSystems",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "780e56a71525f5a1251af7f9d41b12fece9938d9dfb3d423851b3d03b773e37f",
+      "source": {
+        "revision": "a449959f2e286bf491ece235b2ebfd7b8d66d412",
+        "path": "README.md",
+        "sha256": "a72a5b3331e1f8d1669f0c2264be2814680b0422e114008177814273f479e0bc",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Part I, item 24, opening question, equation (I.24.1) and the following coverage clause, printed p. 235 (PDF p. 15).",
+        "prior_credit": "Paul Erdős posed the question in 1961. Robert (Bob) Hough answered it in the negative in Theorem 1 by giving a uniform upper bound of ten to the sixteenth for the least modulus."
+      },
+      "reading": {
+        "en": {
+          "statement": "A distinct covering system is a finite list of congruences $z\\equiv a_i\\pmod{n_i}$ with integer representatives $a_i$ and natural moduli $1<n_1<\\cdots<n_k$, such that every $z\\in\\mathbb{Z}$ satisfies at least one of the congruences.\n\nFor every cutoff $c\\in\\mathbb{N}$, does there exist such a system with $c<n_1<\\cdots<n_k$?",
+          "title": "Erdős’s minimum modulus question for distinct covering systems",
+          "value": "The formal target asks for a finite cover of every integer with one residue class per modulus and with all moduli above each prescribed cutoff. A disproof exhibits a cutoff above which no such system exists."
+        },
+        "zh": {
+          "statement": "互异模数覆盖系由有限个同余式 $z\\equiv a_i\\pmod{n_i}$ 组成，其中 $a_i$ 是整数代表元，模数是满足 $1<n_1<\\cdots<n_k$ 的自然数，且每个整数 $z\\in\\mathbb{Z}$ 都满足至少一个同余式。\n\n对每个自然数下界 $c\\in\\mathbb{N}$，是否都存在这样的覆盖系，使得 $c<n_1<\\cdots<n_k$？",
+          "title": "埃尔德什关于互异模数覆盖系的最小模数问题",
+          "value": "形式化命题询问能否对每个指定下界，用模数均超过该下界的有限多个同余类覆盖全体整数，每种模数只配一个同余类。否证给出一个使这类覆盖系无法存在的下界。"
+        }
+      }
+    }
+  }
 }
